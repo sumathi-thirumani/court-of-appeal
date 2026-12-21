@@ -40,8 +40,8 @@ on:
         required: false
         default: true
         type: boolean
-      llm_verification_advice_enabled:
-        description: 'LLM: Verification'
+      llm_verification_suggestions_enabled:
+        description: 'LLM: Verification suggestions'
         required: false
         default: true
         type: boolean
@@ -89,7 +89,7 @@ jobs:
       dry_run: ${{ inputs.dry_run }}
       llm_enabled: ${{ inputs.llm_enabled }}
       llm_grouping_enabled: ${{ inputs.llm_enabled && inputs.llm_grouping_enabled }}
-      llm_verification_advice_enabled: ${{ inputs.llm_enabled && inputs.llm_verification_advice_enabled }}
+      llm_verification_suggestions_enabled: ${{ inputs.llm_enabled && inputs.llm_verification_suggestions_enabled }}
       python_version: ${{ inputs.python_version }}
       node_version: ${{ inputs.node_version }}
       dotnet_version: ${{ inputs.dotnet_version }}
